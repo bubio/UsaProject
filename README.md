@@ -1,5 +1,7 @@
 # Usa Project
 
+## !! This page will be made private on 1 January 2027 !!
+
 <p align="center">
   <img src="assets/AppIcon.png" alt="UsaProject" width="128" height="128">
 </p>
@@ -101,3 +103,4 @@ zig build -Doptimize=ReleaseFast
 ```powershell
 zig build -Doptimize=ReleaseFast
 ```
+ 
